@@ -10,4 +10,4 @@ Sitio estático (sin build). Método: Explora → Hipótesis → Valida → Reto
 ## Desplegar
 `git init && git add . && git commit -m init`, súbelo a GitHub, importa el repo en Vercel (Framework: Other, sin build ni output dir).
 ## Pendiente
-Laboratorios para OA 1, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14.
+Los 15 OA tienen laboratorio. Siguiente: agregar casos límite y más preguntas por OA, y manifest PWA.
